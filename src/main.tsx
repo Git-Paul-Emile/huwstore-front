@@ -6,6 +6,7 @@ import { PersistQueryClientProvider } from "@tanstack/react-query-persist-client
 import { createSyncStoragePersister } from "@tanstack/query-sync-storage-persister";
 import { AppRoutes } from "./routes/AppRoutes";
 import ErrorBoundary from "./components/ErrorBoundary";
+import MetaPixelPageView from "./components/MetaPixelPageView";
 import { monitoring } from "./lib/monitoring";
 import "./index.css";
 
@@ -75,6 +76,7 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
         }}
       >
         <BrowserRouter>
+          <MetaPixelPageView />
           <AppRoutes />
         </BrowserRouter>
       </PersistQueryClientProvider>

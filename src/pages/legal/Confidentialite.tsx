@@ -25,7 +25,7 @@ export default function Confidentialite() {
   });
 
   return (
-    <LegalPage title="Politique de confidentialité" updatedAt="septembre 2026">
+    <LegalPage title="Politique de confidentialité" updatedAt="novembre 2026">
       <Section title="Qui traite vos données">
         <p>
           {shop.shopName}, boutique établie à {shop.city}
@@ -51,8 +51,10 @@ export default function Confidentialite() {
 
       <Section title="Pourquoi nous les conservons">
         <p>
-          Uniquement pour préparer et livrer vos commandes, vous joindre à leur sujet, et vous permettre de retrouver
-          vos achats passés depuis votre compte. Vos données ne sont ni revendues, ni utilisées à des fins publicitaires.
+          Les données de commande servent à préparer et livrer vos achats, vous joindre à leur sujet, et vous permettre
+          de retrouver vos achats passés depuis votre compte. Le pixel Meta mesure les consultations des pages du site
+          pour évaluer les visites issues des campagnes publicitaires. Il transmet un événement de consultation, l'adresse
+          de la page visitée et des informations techniques sur le navigateur ; aucun événement d'achat n'est configuré.
         </p>
       </Section>
 
@@ -66,6 +68,7 @@ export default function Confidentialite() {
           base de données du site, et le service qui expédie les e-mails de confirmation de commande, lequel reçoit
           votre adresse e-mail et le contenu du message.
         </p>
+        <p>Le pixel Meta (Meta Platforms) reçoit ces informations de navigation pour mesurer les visites provenant de nos campagnes.</p>
       </Section>
 
       <Section title="Combien de temps">
@@ -85,7 +88,8 @@ export default function Confidentialite() {
 
       <Section title="Cookies et mémoire du navigateur">
         <p>
-          Ce site n'utilise aucun cookie publicitaire, aucune mesure d'audience et aucun traceur tiers.
+          Le pixel Meta est un traceur tiers utilisé pour mesurer les consultations des pages liées à nos campagnes.
+          Meta peut utiliser des cookies ou d'autres identifiants du navigateur pour associer ces événements à une visite.
         </p>
         <p>
           Deux cookies strictement techniques sont déposés <strong>lorsque vous vous connectez à votre compte</strong> :
